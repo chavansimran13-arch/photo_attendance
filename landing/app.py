@@ -4,7 +4,7 @@ import os
 app = Flask(__name__)
 
 # Configurable app URL: defaults to local Streamlit URL if running locally
-STREAMLIT_URL = os.environ.get("STREAMLIT_URL", "http://localhost:8501")
+STREAMLIT_URL = os.environ.get("STREAMLIT_URL", "http://localhost:8502")
 
 @app.route('/')
 def home():
